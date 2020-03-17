@@ -5,10 +5,10 @@
 https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/keywords/statement-keywords
 throw, try-catch, try-finally, try-catch-finally
 
-C# 7.0 in a Nutshell - pg. 158 - 166 
-Try-Catch - tries to run a method and then, "catches" the error and returns and error message. 
-Try-Catch-Finally - same as above, but finally is always run and often consists of disconnecting things that may leave things vulnerable (ex. disconnect network, etc)
-Throw - Stops the code at this point. Can also throw all the way back down the stack to Main.
+## C# 7.0 in a Nutshell - pg. 158 - 166 
+* Try-Catch - tries to run a method and then, "catches" the error and returns and error message. 
+* Try-Catch-Finally - same as above, but finally is always run and often consists of disconnecting things that may leave things vulnerable (ex. disconnect network, etc)
+* Throw - Stops the code at this point. Can also throw all the way back down the stack to Main.
 
 
 
