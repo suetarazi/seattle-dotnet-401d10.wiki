@@ -4,8 +4,15 @@ https://docs.microsoft.com/en-us/dotnet/standard/io/
 Definitions:
 * File = an ordered and named collection of bytes that has persistent storage.
 * Stream = a sequence of bytes that you can use to read from and write to a backing store, which can be one of several storage mediums (for example, disks or memory).
-*I/O = (input/output) the transfer of data either to or from a storage medium. Applies to files and streams. 
-
+* I/O = (input/output) the transfer of data either to or from a storage medium. Applies to files and streams. 
+* Commonly Used File Directory Classes:
+1. File
+1. FileInfo
+1. Directory
+1. DirectoryInfo
+1. Path
+* Streams involve 3 fundamental operations: Reading, Writing, Seeking
+1. Several stream classes exist as well
 
 https://docs.microsoft.com/en-us/dotnet/standard/io/how-to-write-text-to-a-file
 ### How to write text to a file:
