@@ -21,5 +21,9 @@ https://docs.microsoft.com/en-us/dotnet/csharp/language-reference/builtin-types/
 * Some built in enums include Days, Months
 
 ###
-C7 in a Nutshell: Ch 7 Collections (301-313, 324-327) 
-Enums(118-124)
+C7 in a Nutshell: Ch 7 Collections and Enums (301-313, 324-327, 118-124)
+* The MoveNext() moves to the next element in the collection
+* IEnumerable and IEnumerator provide minimum functionalty (enumeration only) 
+* ICollection - also has Count property
+* IList and IDictionary<K,V> interfaces - Maximum functionalty: includes random access by index/key
+* Enums is a special value type that assigns a numeric value to each option
