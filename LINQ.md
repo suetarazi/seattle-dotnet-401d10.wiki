@@ -21,6 +21,13 @@ https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/i
 
 
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/basic-linq-query-operations
-
+* Obtaining a data source - here we use FROM 
+* Filtering: use a bool, in this case WHERE
+* Ordering: use ORDERBY
+* Grouping: use GROUP xxx BY xxx
+* Joining: use JOIN xxx in XXX on XXX
 
 https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/walkthrough-writing-queries-linq
+* An excellent article detailing how to create a searchable list in C#, then write a query, then use foreach to execute it. 
+
+
