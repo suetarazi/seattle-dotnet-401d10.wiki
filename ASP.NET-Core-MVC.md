@@ -7,3 +7,6 @@ MVC - used for separation of concerns: user requests are routed to a Controller 
 
 * View: responsible for presenting content through UI. Use Razor view engine to embed .NET code into HTML.
 * Controller: the components that handle the interaction (between the user and between the model). Controller is the initial entry point and 'controls' how the app responds given a request.
+
+The following tutorial is a helpful place to start:
+https://docs.microsoft.com/en-us/aspnet/core/tutorials/first-mvc-app/?view=aspnetcore-3.1
