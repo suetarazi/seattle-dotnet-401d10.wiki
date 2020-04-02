@@ -17,12 +17,16 @@ https://docs.microsoft.com/en-us/aspnet/core/mvc/views/tag-helpers/intro?view=as
 * allows a developer to produce more robust, reliable, and maintainable code using information only available on the server
 
 https://docs.microsoft.com/en-us/aspnet/core/mvc/views/working-with-forms?view=aspnetcore-2.1
-
+Form Tag Helper has 4 main functions:
+1. Generates the HTML <FORM> action attribute value for a MVC controller action or named route
+1. Generates a hidden Request Verification Token to prevent cross-site request forgery (when used with the [ValidateAntiForgeryToken] attribute in the HTTP Post action method)
+1. Provides the asp-route-<Parameter Name> attribute, where <Parameter Name> is added to the route values. The routeValues parameters to Html.BeginForm and Html.BeginRouteForm provide similar functionality.
+1. Has an HTML Helper alternative Html.BeginForm and Html.BeginRouteForm
 
 https://getbootstrap.com/
-
+* Free connection to bootstrap
 
 https://scrimba.com/g/gbootstrap4
-
+* bootstrap tutorial
 
 
