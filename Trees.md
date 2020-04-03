@@ -16,3 +16,9 @@ Definitions:
 
 * Binary tree - can have up to two children per node (L and R)
 
+* BigO
+1. Inserting a new node is O(n) time.
+1. Searching for a node is O(n) time.
+1. Node insertion using breadth first insertion is O(w) Space, where w is the largest width of the tree.
+1. Height of a tree is log n, where n is the number of nodes.
+1. Searching a binary search tree is O(h) where h is the height of the tree.  BigO Space of a binary search tree is O(1) because we are not allocating additional space. 
