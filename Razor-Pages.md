@@ -1,5 +1,10 @@
 https://docs.microsoft.com/en-us/aspnet/core/razor-pages/?view=aspnetcore-2.2&tabs=visual-studio
 
+https://jonhilton.net/razor-pages-or-mvc-a-quick-comparison/
+A Comparison of work flow in the MVC model vs the Razor Pages model:
+
+![MVC Model](https://jonhilton.net/img/mvc-vs-razorpages/2018-03-21-21-24-05.png)
+![Razor Pages Model](https://jonhilton.net/img/mvc-vs-razorpages/2018-03-21-21-26-41.png)
 
 https://gunnarpeipman.com/aspnet-core-razor-pages/
 * Razor pages make it easier to get to web development for beginners as Razor pages are more lightweight than MVC. 
