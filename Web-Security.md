@@ -1,9 +1,9 @@
 https://howhttps.works/why-do-we-need-https/
 * A great comic on why we need https!
 
-We need it for 3 reasons: 
-1.Privacy - Privacy means that no one can eavesdrop on your messages.
-1.integrity - Integrity means that the message is not manipulated on the way to its destination (a.k.a. a man-in-the-middle attack).
+* We need it for 3 reasons: 
+1. Privacy - Privacy means that no one can eavesdrop on your messages.
+1. integrity - Integrity means that the message is not manipulated on the way to its destination (a.k.a. a man-in-the-middle attack).
 1. identification - A digital signature attached to a message can identify the sender. identification means that the site that you are visiting is indeed the one you think it is. 
 
 https://dotnetcoretutorials.com/2017/10/16/owasp-top-10-asp-net-core-broken-authentication-session-management/
